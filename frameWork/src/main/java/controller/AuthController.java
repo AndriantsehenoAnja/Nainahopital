@@ -7,7 +7,7 @@ import model.Role;
 import service.AuthService;
 
 import mg.etu4370.annotation.Controller;
-import mg.etu4370.annotation.Inject;
+import mg.etu4370.annotation.Inject;lllll
 import mg.etu4370.annotation.AnjaParameter;
 import mg.etu4370.annotation.UrlMapping;
 
